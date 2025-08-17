@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Event</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bg-primary text-white text-center p-4">
+    <h1>Welcome to the Local Event</h1>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Event</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container mt-4">
+    <section class="text-center mb-4">
+        <img src="assets/banner.jpg" class="img-fluid rounded shadow" alt="Event Banner">
+    </section>
+
+    <section>
+        <h2 class="text-primary fw-bold">Event Schedule</h2>
+        <table class="table table-striped table-bordered table-dark">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>10:00 AM</td><td>Opening Ceremony</td></tr>
+                <tr><td>11:00 AM</td><td>Music Performance</td></tr>
+                <tr><td>01:00 PM</td><td>Food Festival</td></tr>
+                <tr><td>03:00 PM</td><td>Games & Competitions</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2 class="text-primary fw-bold">Activities</h2>
+        <div class="row text-center">
+            <div class="col-md-3 mb-3">
+                <img src="assets/music.jpg" class="img-fluid rounded" alt="Music">
+                <p>Music</p>
+            </div>
+            <div class="col-md-3 mb-3">
+                <img src="assets/dance.jpg" class="img-fluid rounded" alt="Dance">
+                <p>Dance</p>
+            </div>
+            <div class="col-md-3 mb-3">
+                <img src="assets/food.jpg" class="img-fluid rounded" alt="Food">
+                <p>Food Stalls</p>
+            </div>
+            <div class="col-md-3 mb-3">
+                <img src="assets/games.jpg" class="img-fluid rounded" alt="Games">
+                <p>Games</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mt-4">
+        <h2 class="text-primary fw-bold">Media</h2>
+        <video controls width="320" height="240">
+            <source src="assets/promo.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+        <br><br>
+        <audio controls>
+            <source src="assets/theme.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+</main>
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>&copy; 2025 Local Event. All rights reserved.</p>
+</footer>
+</body>
+</html>
